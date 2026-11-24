@@ -1,0 +1,1940 @@
+# Copyright (C) 2026 QuadLayers
+# This file is distributed under the GPLv3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Social Feed Gallery 5.0.16\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/insta-gallery\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-24T16:09:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: insta-gallery\n"
+
+#. Plugin Name of the plugin
+#: insta-gallery.php:4
+msgid "Social Feed Gallery"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: insta-gallery.php:5
+msgid "https://quadlayers.com/products/instagram-feed-gallery/"
+msgstr ""
+
+#. Description of the plugin
+#: insta-gallery.php:6
+msgid "Display beautiful and responsive galleries on your website from your Instagram feed account."
+msgstr ""
+
+#. Author of the plugin
+#: insta-gallery.php:9
+msgid "QuadLayers"
+msgstr ""
+
+#. Author URI of the plugin
+#: insta-gallery.php:10
+msgid "https://quadlayers.com"
+msgstr ""
+
+#: compatibility/widget.php:16
+msgid "Displays your Instagram gallery"
+msgstr ""
+
+#: compatibility/widget.php:60
+msgid "Title"
+msgstr ""
+
+#: compatibility/widget.php:64
+msgid "Select your Instagram gallery"
+msgstr ""
+
+#: compatibility/widget.php:77
+msgid "Please add new gallery in plugin admin panel, then come back and select your gallery to here."
+msgstr ""
+
+#: compatibility/widget.php:81
+msgid "Add New Gallery"
+msgstr ""
+
+#: lib/api/fetch/business/class-base.php:49
+#: lib/api/fetch/personal/class-base.php:45
+msgid "Unexpected error! Please reload the page."
+msgstr ""
+
+#: lib/api/fetch/business/class-base.php:53
+#: lib/api/fetch/business/hashtag-id/class-get.php:106
+#: lib/api/fetch/personal/class-base.php:50
+#: lib/api/rest/endpoints/backend/feeds/class-create.php:27
+msgid "Unknown error."
+msgstr ""
+
+#: lib/api/fetch/business/comments/class-get.php:127
+msgid "Invalid media ID format."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/accounts/class-create.php:20
+msgid "access_token not set."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/accounts/class-create.php:24
+msgid "id not set."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/accounts/class-create.php:30
+#: lib/services/class-account-connection.php:128
+msgid "Unable to create account."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/accounts/class-delete.php:25
+msgid "Can't delete account, account_id not found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/accounts/class-get.php:30
+#, php-format
+msgid "Account %s not found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-clear-cache.php:20
+msgid "Bad Request, feed settings not found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-clear-cache.php:27
+#: lib/api/rest/endpoints/backend/feeds/class-delete.php:33
+msgid "Bad Request, feed settings attributes not setted."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-clear-cache.php:40
+#: lib/api/rest/endpoints/backend/feeds/class-delete.php:45
+msgid "Bad Request, feed tag not setted."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-clear-cache.php:43
+#: lib/api/rest/endpoints/backend/feeds/class-delete.php:48
+msgid "Bad Request, feed order by not setted."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-create.php:21
+#: lib/api/rest/endpoints/backend/feeds/class-edit.php:22
+msgid "Feed not setted."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-delete.php:22
+msgid "Feed id not found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-delete.php:29
+msgid "Can't delete feed, feed_id not found."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-edit.php:28
+msgid "Feed cannot be updated."
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/feeds/class-get.php:29
+#, php-format
+msgid "Feed %s not found"
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/settings/class-get.php:21
+#: lib/api/rest/endpoints/backend/settings/class-save.php:27
+msgid "Unknown error"
+msgstr ""
+
+#: lib/api/rest/endpoints/backend/settings/class-save.php:21
+msgid "Settings not saved."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-hashtag-media.php:36
+#, php-format
+msgid "Instagram API limitation: You have reached the maximum of 30 unique hashtags in a 7-day period. Please try again later or use a previously searched hashtag. Remaining searches: %d"
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-hashtag-media.php:75
+#, php-format
+msgid "Account id %s not found to fetch hashtag media."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-hashtag-media.php:87
+msgid "The account must be professional to show a hashtag feed."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-media-comments.php:53
+#, php-format
+msgid "Account id %s not found to fetch comments."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-media-comments.php:65
+msgid "Comments API is only available for Business accounts."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-tagged-media.php:57
+#, php-format
+msgid "Account id %s not found to fetch tagged media."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-tagged-media.php:69
+msgid "The account must be professional to show tagged media."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-tagged-media.php:86
+msgid "This feed has no elements. Reels are currently hidden in this feed."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-tagged-media.php:91
+msgid "No tagged media found for this account."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-media.php:58
+#, php-format
+msgid "Account id %s not found to fetch user media."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-media.php:79
+#: lib/api/rest/endpoints/frontend/class-user-media.php:109
+msgid "This feed has no elements. Reels are currently hidden in this feed "
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-media.php:84
+#: lib/api/rest/endpoints/frontend/class-user-media.php:114
+msgid "This feed has no elements."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-profile.php:45
+#, php-format
+msgid "Account id %s not found to fetch user profile."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-stories.php:51
+#, php-format
+msgid "Account id %s not found to fetch user stories."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-stories.php:63
+msgid "Stories are only available for Professional accounts."
+msgstr ""
+
+#: lib/api/rest/endpoints/frontend/class-user-stories.php:79
+msgid "No active stories found for this account."
+msgstr ""
+
+#: lib/controllers/class-backend.php:58
+#: lib/controllers/class-backend.php:59
+#: build/backend/js/index.js:46
+msgid "Welcome"
+msgstr ""
+
+#: lib/controllers/class-backend.php:66
+#: lib/controllers/class-backend.php:67
+#: build/backend/js/index.js:46
+msgid "Accounts"
+msgstr ""
+
+#: lib/controllers/class-backend.php:74
+#: lib/controllers/class-backend.php:75
+#: build/backend/js/index.js:46
+msgid "Feeds"
+msgstr ""
+
+#: lib/controllers/class-backend.php:82
+#: lib/controllers/class-backend.php:83
+#: vendor_packages/wp-plugin-table-links.php:9
+#: build/backend/js/index.js:46
+msgid "Settings"
+msgstr ""
+
+#: lib/controllers/class-backend.php:90
+#: lib/controllers/class-backend.php:93
+#: lib/controllers/class-elementor-widget.php:280
+#: lib/controllers/class-elementor-widget.php:284
+#: lib/controllers/class-elementor-widget.php:342
+#: lib/controllers/class-elementor-widget.php:361
+#: lib/controllers/class-elementor-widget.php:469
+#: lib/controllers/class-elementor-widget.php:488
+#: lib/controllers/class-elementor-widget.php:507
+#: lib/controllers/class-elementor-widget.php:536
+#: lib/controllers/class-elementor-widget.php:555
+#: lib/controllers/class-elementor-widget.php:574
+#: lib/controllers/class-elementor-widget.php:718
+#: lib/controllers/class-elementor-widget.php:728
+#: lib/controllers/class-elementor-widget.php:738
+#: lib/controllers/class-elementor-widget.php:863
+#: lib/controllers/class-elementor-widget.php:885
+#: lib/controllers/class-elementor-widget.php:1099
+#: lib/controllers/class-elementor-widget.php:1121
+#: lib/controllers/class-elementor-widget.php:1135
+#: lib/controllers/class-elementor-widget.php:1147
+#: lib/controllers/class-elementor-widget.php:1159
+#: lib/controllers/class-elementor-widget.php:1174
+#: lib/controllers/class-elementor-widget.php:1186
+#: lib/controllers/class-elementor-widget.php:1315
+#: lib/controllers/class-elementor-widget.php:1412
+#: lib/controllers/class-elementor-widget.php:1422
+#: lib/controllers/class-elementor-widget.php:1450
+#: lib/controllers/class-elementor-widget.php:1604
+#: lib/controllers/class-elementor-widget.php:1614
+#: vendor_packages/wp-plugin-table-links.php:14
+#: build/backend/js/index.js:46
+msgid "Premium"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:38
+#: build/gutenberg/js/index.js:2
+msgid "Instagram Feed"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:88
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Cache"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:96
+msgid "The cache will be cleared automatically when you save the widget settings. To manually clear cache, click the button below."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:104
+#: lib/controllers/class-elementor-widget.php:106
+#: build/gutenberg/js/index.js:2
+msgid "Clear Cache"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:119
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "General"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:155
+msgid "You need to create an Instagram account first. Go to Instagram Feed Gallery → Accounts and add a new account."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:163
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Account"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:167
+msgid "Additional Instagram accounts (Premium)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:175
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Source"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:179
+#: lib/controllers/class-elementor-widget.php:1109
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Username"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:180
+#: lib/controllers/class-elementor-widget.php:209
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Tag"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:181
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Tagged (Premium)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:182
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Stories (Premium)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:199
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Hashtag, Tagged, and Stories options are only available for professional accounts."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:222
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Instagram API limitation: You are limited to 30 unique hashtags in a 7-day period."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:234
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "This feed will display photos where your Instagram account has been tagged by other users."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:246
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "This feed will display your active Instagram stories. Stories expire after 24 hours."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:257
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Order by"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:261
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Recent (Within 24 hours)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:262
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Top (Most popular first)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:272
+msgid "Gallery"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:276
+#: lib/controllers/class-elementor-widget.php:597
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Carousel"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:280
+msgid "Masonry"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:284
+#: lib/controllers/class-elementor-widget.php:708
+msgid "Highlight"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:292
+#: build/backend/js/index.js:46
+msgid "Layout"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:303
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Limit"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:321
+#: build/gutenberg/js/index.js:2
+msgid "Hide feed reels"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:333
+#: build/gutenberg/js/index.js:2
+msgid "Hide feed copyright"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:342
+msgid "Aspect ratio - Width"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:361
+msgid "Aspect ratio - Height"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:380
+msgid "Copyright placeholder"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:383
+msgid "Enter copyright placeholder text"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:397
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Responsive"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:405
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "These responsive settings will override the main feed settings for different screen sizes."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:414
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Desktop"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:423
+#: lib/controllers/class-elementor-widget.php:488
+#: lib/controllers/class-elementor-widget.php:555
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Columns"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:441
+#: lib/controllers/class-elementor-widget.php:507
+#: lib/controllers/class-elementor-widget.php:574
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Spacing"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:460
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Tablet"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:469
+#: lib/controllers/class-elementor-widget.php:536
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Breakpoint (px)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:527
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Mobile"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:607
+msgid "Centered slides"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:610
+msgid "Enable centered slides position"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:618
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Autoplay"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:628
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Autoplay Interval"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:650
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Navigation"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:660
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Navigation color"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:677
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Pagination"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:687
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Pagination color"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:718
+#: build/backend/js/index.js:46
+msgid "Highlight by tag"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:721
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Highlight feeds items with this tags"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:728
+#: build/backend/js/index.js:46
+msgid "Highlight by id"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:731
+msgid "Highlight feeds items with this ID"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:738
+#: build/backend/js/index.js:46
+msgid "Highlight by position"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:741
+msgid "Highlight feeds items in these positions (comma-separated)"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:752
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Image"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:760
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Lazy load"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:763
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Defers image load"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:770
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Mask"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:773
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display mask on hover"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:780
+#: lib/controllers/class-elementor-widget.php:942
+#: lib/controllers/class-elementor-widget.php:1478
+#: lib/controllers/class-elementor-widget.php:1560
+#: lib/controllers/class-elementor-widget.php:1642
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Background"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:797
+#: lib/controllers/class-elementor-widget.php:874
+#: lib/controllers/class-elementor-widget.php:1221
+msgid "Likes and comments options are only available for professional accounts."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:808
+#: lib/controllers/class-elementor-widget.php:1019
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Likes count"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:811
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display likes count in mask"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:821
+#: lib/controllers/class-elementor-widget.php:1053
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Comments count"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:824
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display comments count in mask"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:834
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Icons color"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:855
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Card"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:863
+#: lib/controllers/class-elementor-widget.php:1099
+#: lib/controllers/class-elementor-widget.php:1210
+#: lib/controllers/class-elementor-widget.php:1412
+#: lib/controllers/class-elementor-widget.php:1522
+#: lib/controllers/class-elementor-widget.php:1604
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:866
+msgid "Display the Instagram item card"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:885
+#: lib/controllers/class-elementor-widget.php:1450
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Radius"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:914
+#: lib/controllers/class-elementor-widget.php:1349
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Font size"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:958
+#: lib/controllers/class-elementor-widget.php:1576
+#: lib/controllers/class-elementor-widget.php:1659
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Background hover"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:974
+#: lib/controllers/class-elementor-widget.php:1494
+#: lib/controllers/class-elementor-widget.php:1544
+#: lib/controllers/class-elementor-widget.php:1626
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Text color"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:990
+#: lib/controllers/class-elementor-widget.php:1422
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Padding"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1022
+msgid "Display likes count in card"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1032
+#: lib/controllers/class-elementor-widget.php:1379
+msgid "Text length"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1056
+msgid "Display comments count in card"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1066
+#: lib/controllers/class-elementor-widget.php:1328
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Text align"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1070
+#: lib/controllers/class-elementor-widget.php:1249
+#: lib/controllers/class-elementor-widget.php:1332
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Left"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1071
+#: lib/controllers/class-elementor-widget.php:1333
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Center"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1072
+#: lib/controllers/class-elementor-widget.php:1250
+#: lib/controllers/class-elementor-widget.php:1334
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Right"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1091
+#: lib/controllers/class-elementor-widget.php:1263
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Profile"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1102
+#: lib/controllers/class-elementor-widget.php:1266
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display user profile or tag info"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1121
+msgid "Avatar"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1135
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Full name"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1147
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Follow text"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1159
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Website"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1161
+msgid "https://your-link.com"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1174
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Website link text"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1186
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Biography"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1202
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Modal"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1213
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display modal by clicking on image"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1233
+msgid "Comments option is not available for Instagram Stories."
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1245
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Sidebar align"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1251
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Bottom"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1252
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Top"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1276
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Show likes count"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1279
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display likes count in sidebar"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1289
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Show comments count"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1292
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display comments count in sidebar"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1302
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Show description"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1305
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display description in the sidebar"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1315
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Show comments list"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1318
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display comments list in sidebar"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1404
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Box"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1415
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display the Instagram Feed inside a customizable box"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1514
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Button"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1525
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display the button to open Instagram site link"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1532
+#: lib/controllers/class-elementor-widget.php:1614
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Text"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1596
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Button Load More"
+msgstr ""
+
+#: lib/controllers/class-elementor-widget.php:1607
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display the button to load more videos"
+msgstr ""
+
+#: lib/controllers/class-elementor.php:68
+msgid "Premium Feature"
+msgstr ""
+
+#: lib/controllers/class-elementor.php:69
+msgid "This option is available only in the Premium version. Unlock it now at QuadLayers."
+msgstr ""
+
+#: lib/controllers/class-elementor.php:70
+msgid "Confirm"
+msgstr ""
+
+#: lib/controllers/class-elementor.php:71
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Cancel"
+msgstr ""
+
+#: lib/models/class-accounts.php:77
+#: lib/services/class-account-connection.php:55
+msgid "Error creating account."
+msgstr ""
+
+#: lib/models/class-feeds.php:130
+msgid "Error creating feed."
+msgstr ""
+
+#. translators: %s: Instagram account id
+#: lib/services/class-token-notifier.php:178
+#, php-format
+msgid "ID %s"
+msgstr ""
+
+#. translators: %d: number of days
+#: lib/services/class-token-notifier.php:182
+#, php-format
+msgid "%d day from now"
+msgid_plural "%d days from now"
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/services/class-token-notifier.php:185
+msgid "Hi,"
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account
+#: lib/services/class-token-notifier.php:191
+#, php-format
+msgid "[%1$s] Instagram account %2$s could not be renewed automatically"
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account, 3: date, 4: site URL, 5: days from now
+#: lib/services/class-token-notifier.php:195
+#, php-format
+msgid "Social Feed Gallery on %1$s (%4$s) renews the connection to the Instagram account %2$s automatically, but the last attempts failed. If this continues, the feed will stop showing new posts on %3$s (%5$s)."
+msgstr ""
+
+#. translators: 6: reconnect link
+#: lib/services/class-token-notifier.php:197
+#, php-format
+msgid ""
+"To fix it, open this link and approve access in the Instagram window:\n"
+"%6$s"
+msgstr ""
+
+#: lib/services/class-token-notifier.php:198
+msgid "We will keep trying in the background and remind you once more, 3 days before that date."
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account, 3: date
+#: lib/services/class-token-notifier.php:203
+#, php-format
+msgid "[%1$s] Reconnect Instagram account %2$s before %3$s"
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account, 3: date, 4: site URL, 5: days from now
+#: lib/services/class-token-notifier.php:207
+#, php-format
+msgid "The Instagram account %2$s used by Social Feed Gallery on %1$s (%4$s) needs to be reconnected by %3$s (%5$s)."
+msgstr ""
+
+#. translators: 3: date
+#: lib/services/class-token-notifier.php:209
+#, php-format
+msgid "Meta asks accounts connected through Facebook to approve access again from time to time. If you don't, the feed may stop showing new posts after %3$s."
+msgstr ""
+
+#. translators: 6: reconnect link
+#: lib/services/class-token-notifier.php:211
+#, php-format
+msgid ""
+"Reconnecting takes about a minute. Open this link and approve access in the Facebook window:\n"
+"%6$s"
+msgstr ""
+
+#: lib/services/class-token-notifier.php:212
+msgid "We will remind you once more, 3 days before that date."
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account, 3: date
+#: lib/services/class-token-notifier.php:218
+#, php-format
+msgid "[%1$s] Last reminder: reconnect Instagram account %2$s by %3$s"
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account, 3: date, 4: site URL, 5: days from now
+#: lib/services/class-token-notifier.php:222
+#, php-format
+msgid "This is the last reminder. The connection to the Instagram account %2$s on %1$s (%4$s) ends on %3$s (%5$s)."
+msgstr ""
+
+#: lib/services/class-token-notifier.php:224
+msgid "After that date the feed will stop showing new posts."
+msgstr ""
+
+#: lib/services/class-token-notifier.php:225
+msgid "After that date the feed may stop showing new posts."
+msgstr ""
+
+#. translators: 6: reconnect link
+#: lib/services/class-token-notifier.php:227
+#, php-format
+msgid ""
+"Open this link and approve access to keep it working:\n"
+"%6$s"
+msgstr ""
+
+#: lib/services/class-token-notifier.php:228
+msgid "If you already reconnected the account, you can ignore this email."
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account
+#: lib/services/class-token-notifier.php:234
+#, php-format
+msgid "[%1$s] Instagram feed for %2$s has stopped updating"
+msgstr ""
+
+#. translators: 1: site name, 2: Instagram account, 4: site URL
+#: lib/services/class-token-notifier.php:238
+#, php-format
+msgid "Instagram no longer accepts the connection to the account %2$s on %1$s (%4$s), so the feed can't show new posts."
+msgstr ""
+
+#. translators: 6: reconnect link
+#: lib/services/class-token-notifier.php:240
+#, php-format
+msgid ""
+"To restore it, open this link and approve access again:\n"
+"%6$s"
+msgstr ""
+
+#: lib/services/class-token-notifier.php:241
+msgid "This is the only email about this problem. We won't write about this account again until it is reconnected."
+msgstr ""
+
+#. translators: 1: site name, 4: site URL, 7: settings link
+#: lib/services/class-token-notifier.php:246
+#, php-format
+msgid ""
+"--\n"
+"Sent by the Social Feed Gallery plugin on %1$s (%4$s).\n"
+"To change who receives these emails, go to Social Feed Gallery > Settings: %7$s"
+msgstr ""
+
+#: lib/services/class-token-renewal.php:157
+msgid "Every 25 days (token check)"
+msgstr ""
+
+#: lib/services/class-token-renewal.php:162
+msgid "Every fifty days"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:30
+msgid "Turn more visitors into customers."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:39
+msgid "Social Chat allows your users to start a conversation from your website directly to your WhatsApp phone number with one click."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:52
+msgid "Add TikTok videos in minutes."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:61
+msgid "Display TikTok videos on your WordPress site with responsive galleries, custom layouts, and an engaging lightbox popup."
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:75
+msgid "Enjoying Social Feed Gallery?"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:83
+msgid "A quick 5-star review helps us keep improving the plugin and supporting users like you. It only takes 2 seconds — thank you!"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:86
+msgid "Report a bug"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:94
+#: build/backend/js/index.js:46
+msgid "Purchase Now"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:103
+msgid "Save 20% today!"
+msgstr ""
+
+#: vendor_packages/wp-notice-plugin-promote.php:112
+#, php-format
+msgid "Today we have a special gift for you. Use the coupon code %1$s within the next 48 hours to receive a %2$s discount on the premium version of the %3$s plugin."
+msgstr ""
+
+#: vendor_packages/wp-plugin-table-links.php:21
+#: build/backend/js/index.js:46
+msgid "Support"
+msgstr ""
+
+#: vendor_packages/wp-plugin-table-links.php:26
+#: build/backend/js/index.js:46
+msgid "Documentation"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Demo"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Professional"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "Hi! We are Quadlayers, we are expanding our products portfolio, according to social trends!  So… enjoy our first version of %s. We are developing new features"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "Thank you for choosing our %s plugin for WordPress! Here you can see our demo and test the features we offer in the premium version."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "View demo"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "If you have any doubt or you find any issue don't hesitate to contact us through our ticket system or join our community to meet other %s users."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Submit ticket"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Community"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "If you want to get in touch with other %s users or be aware of our promotional discounts join our community now."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Join our community"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Loading…"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Access token copied to clipboard."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Can't copy the access token."
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "You are about to delete the %s account."
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Continue"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Manually connect an account"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Account ID:"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Enter a account ID"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Access Token:"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Enter access token"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "If you are experiencing issues linking your account, you can try doing it manually. If the problems persist, please review the <a>documentation</a> or contact us, and we will be happy to assist you."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Access token not working? Please check the <a>access token debugger</a>."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Please click here to get the <link1>basic</link1> or <link2>business</link2> access token."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Save"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Add Personal Account"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid ""
+"To connect your Instagram feed, you need a <b>Professional Instagram account (Business or Creator)</b>. This is required by Instagram in order to generate a valid access token.\n"
+"\n"
+"Professional accounts are free and give you access to tools to help grow your audience.\n"
+"\n"
+"Once you click the button, you'll be redirected to Instagram to authorize the connection. After that, you'll return to this page with your <b>Access Token</b> and <b>User ID</b> ready to use.\n"
+"\n"
+"Learn more: <a>https://help.instagram.com/138925576505882/</a>"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Add Professional Account"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid ""
+"To connect an advanced Instagram account, you'll need to log in with your <b>Facebook account</b>. This is because Instagram professional accounts are managed through Facebook (Meta).\n"
+"\n"
+"Make sure your Instagram account is linked to a <b>Facebook Page</b> and set as a <b>Professional Account (Business or Creator)</b>.\n"
+"\n"
+"Once you authorize access, you'll be redirected back to this page with your <b>Access Token</b> and <b>User ID</b> ready to use.\n"
+"\n"
+"Learn more: <a>https://www.facebook.com/business/help/502981923235522</a>"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Button not working?"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Multiple user accounts and professional accounts are premium features."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Access Token"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Type"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Date"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Action"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Help us to boost this plugin and <a>enjoy Premium benefits!</a>"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Close"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Edit previous media item"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Edit next media item"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Close dialog"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "Edit feed # %s"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "New"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Please select an account"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Please select an Instagram account"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "No Instagram account connected. Please connect your account "
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "here."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Hashtag (Professional)"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Tagged"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Tagged (Professional)"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Stories"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Stories (Professional)"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Please enter Instagram tag"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Please enter Instagram tag order"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Due to the restrictions of the new Instagram API the recent order will only return the most recent images from the past 24 hours."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Due to the restrictions of the new Instagram "
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "API"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid " it is necessary to connect a professional account "
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "(Premium)"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Reels"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Hide reels from feed"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Aspect Ratio"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Copyrighted"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Hide the feeds that have copyright"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Videos containing copyrighted material will not be played. Instead, they will be displayed as images."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Number of images to display"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "(This is a premium feature)"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Highlight feeds items with this ids"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Highlight feeds items in this positions"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Add padding to the box"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Add radius to the box"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change background color in box"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change text color in box"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Centered Slides"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Center slides in carousel."
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Autoplay carousel items"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Moves carousel after a certain amount of time "
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display navigation arrows"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change navigation arrows color"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display pagination dots"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change pagination dots color"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change background color in mask"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Likes and comments options are only available for professional account."
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change icons color in mask"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display card in image"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Add radius to the card"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change font size in cards"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change background color in cards"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change background color hover in cards"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change text color"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Add padding in cards"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Likes"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display likes count in cards"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Comments"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Display comments count in cards"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Length"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Limit the length of the description in the card"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Align description in card"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Align sidebar in modal on desktop"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Comments option for Instagram feeds (all sources except Stories)"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Align description in sidebar"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change font size in sidebar"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change button text"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change Color text in button"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change background color in button"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Change background hover in button"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Select"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Select logo"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Remove"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Change"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Select image"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Feed profile full name"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Follow text here"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Website url here"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Website link text here"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Feed profile biography"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Profile description here"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Feed"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+#, js-format
+msgid "Screen width at which %s layout starts"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+#, js-format
+msgid "Number of columns for %s devices"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/gutenberg/js/index.js:2
+msgid "Space between items in pixels"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "+ Feed"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Shortcode"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Actions"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Feed shortcode copied to clipboard."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Edit feed"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Clear feed cache"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#: build/elementor/js/index.js:1
+#: build/gutenberg/js/index.js:2
+msgid "You are about to reset the cache of this feed."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Delete feed"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "You are about to delele this feed."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Preview feed"
+msgstr ""
+
+#: build/backend/js/index.js:46
+#, js-format
+msgid "Unlock the power of our premium %s plugin which allows you to choose between six beautiful layouts and tone of customizing options."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Multiple account"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Include unlimited user accounts and create feeds galleries for different users with their own layout and settings."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Customize colors"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Customize the colors of the Instagram Feed with a custom background, padding, and a rounded border. It also includes the user or tag profile info in the header of the box"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Load more button"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Allow your users to load more images in the gallery providing an improved user experience."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "More content"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Include some extra content for the images and the Image modal."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Our premium version allows you to include a beautiful card around the video where you can display the number of comments, likes, and video descriptions."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Layouts"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Unlock the power of the masonry and highlight layouts that allows you to display the Instagram Feeds in a grid that supports items of variable size."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Masonry layout"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "The masonry layout is a grid that displays the images with a fixed with and variable height size"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Highlight layout"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "The highlight layout is a masonry grid that allows you to stand out some images with two or three columns width size."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Cache Expiration"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Reset your Instagram feeds cache every x hours."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Notification Email"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Add email to notify about account expiration."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Remove data"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Check this box to remove all data related to this plugin on uninstall."
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Privacy Policy"
+msgstr ""
+
+#: build/backend/js/index.js:46
+msgid "Suggestions"
+msgstr ""
+
+#: build/elementor/js/index.js:1
+msgid "Instagram feed cache cleared successfully!"
+msgstr ""
+
+#: build/elementor/js/index.js:1
+msgid "Error clearing Instagram feed cache. Please try again."
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Please select Instagram account."
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid " Width"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Height"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Number of videos to display"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid " highlight by tag"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid " highlight by id"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid " highlight by position"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Upload"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Please create access token"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Before you start creating feeds, you have to create an access token. Please go to the account tab to connect your Instagram account and then reload this page."
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Please select account"
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Before you start creating feeds, you have to select your Instagram account."
+msgstr ""
+
+#: build/gutenberg/js/index.js:2
+msgid "Display beautiful, responsive galleries from your Instagram feed on your website."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "The created instance does not contain a valid store."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "The account has been updated successfully."
+msgstr ""
+
+#: build/store/js/index.js:1
+#, js-format
+msgid "The account %s has been deleted."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "The feed has been created successfully."
+msgstr ""
+
+#: build/store/js/index.js:1
+#, js-format
+msgid "The feed %s has been deleted."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "The feed has been updated successfully."
+msgstr ""
+
+#: build/store/js/index.js:1
+msgid "Settings saved."
+msgstr ""

@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'quadlayers/insta-gallery',
-        'pretty_version' => 'v5.0.16',
-        'version' => '5.0.16.0',
-        'reference' => '03c12c219549ee2861b1888b81ec46474c43195b',
+        'pretty_version' => 'v5.0.17',
+        'version' => '5.0.17.0',
+        'reference' => 'd03bfc3f3bb5cd29425b4d8f63249a264dd4a2e9',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -76,9 +76,9 @@
             'dev_requirement' => false,
         ),
         'quadlayers/insta-gallery' => array(
-            'pretty_version' => 'v5.0.16',
-            'version' => '5.0.16.0',
-            'reference' => '03c12c219549ee2861b1888b81ec46474c43195b',
+            'pretty_version' => 'v5.0.17',
+            'version' => '5.0.17.0',
+            'reference' => 'd03bfc3f3bb5cd29425b4d8f63249a264dd4a2e9',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

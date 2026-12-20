@@ -409,12 +409,12 @@
             "version_normalized": "1.0.9.0",
             "source": {
                 "type": "git",
-                "url": "https://github.com/quadlayers/wp-dashboard-widget-news.git",
+                "url": "https://github.com/franmastromarino/wp-dashboard-widget-news.git",
                 "reference": "c8f270a3de46f986dab8b9547848dc6b6f0ae7fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/quadlayers/wp-dashboard-widget-news/zipball/c8f270a3de46f986dab8b9547848dc6b6f0ae7fe",
+                "url": "https://api.github.com/repos/franmastromarino/wp-dashboard-widget-news/zipball/c8f270a3de46f986dab8b9547848dc6b6f0ae7fe",
                 "reference": "c8f270a3de46f986dab8b9547848dc6b6f0ae7fe",
                 "shasum": ""
             },

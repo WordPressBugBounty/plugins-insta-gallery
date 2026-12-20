@@ -4,12 +4,12 @@ Donate link: https://quadlayers.com/products/instagram-feed-gallery/
 Tags: Instagram, Instagram feed, Instagram gallery, Instagram Elementor, Instagram widget
 Requires at least: 4.7
 Requires PHP: 5.6
-Tested up to: 7.1
-Stable tag: 5.0.16
+Tested up to: 7.2
+Stable tag: 5.0.17
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 WC requires at least: 4.0
-WC tested up to: 11.3.1
+WC tested up to: 11.4.1
 
 Formerly known as "Instagram Feed", this is the best plugin for displaying Instagram feeds on WordPress. It also supports Instagram reels.
 
@@ -167,6 +167,10 @@ Instagram limits hashtag queries to 30 unique hashtags per 7 days for Profession
 Major update: Now includes native Elementor Instagram block/widget. Show likes, comments and descriptions in modal are now free features. Display user profile in Instagram item modal has been fixed.
 
 == Changelog ==
+
+= 5.0.17 =
+* WooCommerce 11.4.1 compatibility
+* WordPress 7.2 compatibility
 
 = 5.0.16 =
 * WooCommerce 11.3.1 compatibility
